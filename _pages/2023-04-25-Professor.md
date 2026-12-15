@@ -28,7 +28,7 @@ __Associate Professor, Department of Architecture & Architectural Engineering, S
 * [Full Curriculum Vitae](https://docs.google.com/document/d/1taio6Weqx4-L7HkPty6WoQpgZYEDqC3TdxDGAQN0uIo/edit?usp=sharing)
 * [간략 이력서](https://docs.google.com/document/d/1hepM4KX_w01mfOdztIEnDvdapTB2VPGfxixumuToS4o/edit?usp=sharing)
 * 연락처
-  * 주소: 서울특별시 관악구 관악로 1 39동 501호 (우: 08826)
+  * 주소: 서울특별시 관악구 관악로 1 39동 532호 (우: 08826)
   * 전화: 02-880-1553 (연구실), 02-871-5518 (Fax)
   * 전자우편: bumjoon [at] snu.ac.kr
   * 홈페이지: [https://laus.snu.ac.kr](https://laus.snu.ac.kr)
